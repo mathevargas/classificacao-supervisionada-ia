@@ -1,0 +1,20 @@
+# Ambiente local
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets brutos e processados
+data/raw/
+data/processed/
+
+# Modelos treinados podem ser grandes e são gerados pelos scripts
+models/
+
+# Temporários
+tmp/
+*.log
+
+# Arquivos locais do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/

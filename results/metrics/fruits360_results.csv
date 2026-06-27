@@ -1,0 +1,6 @@
+dataset,tipo_dado,modelo,arquitetura_ou_hiperparametros,accuracy,precision,recall,f1_score,tempo_treinamento,tempo_predicao
+Fruits-360 Dataset,imagem,Random Forest config 1,"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0.17381509999995615,0.032277399999657064
+Fruits-360 Dataset,imagem,Random Forest config 2,"{'n_estimators': 200, 'max_depth': 10}",1.0,1.0,1.0,1.0,0.32031219999953464,0.043082700000013574
+Fruits-360 Dataset,imagem,Random Forest config 3,"{'n_estimators': 300, 'max_depth': 20}",1.0,1.0,1.0,1.0,0.5406790000006367,0.05412430000069435
+Fruits-360 Dataset,imagem,MLP scikit-learn,"Imagens vetorizadas + hidden_layer_sizes=(128, 64)",0.98,0.9818181818181819,0.98,0.9799498746867168,2.7923353999995015,0.0034960999992108555
+Fruits-360 Dataset,imagem,CNN Keras,Conv2D+MaxPooling2D x3 + GlobalAveragePooling2D + Dense + Dropout + Softmax,0.99,0.9904761904761905,0.99,0.9899937460913071,5.54854879999948,0.21007790000021487

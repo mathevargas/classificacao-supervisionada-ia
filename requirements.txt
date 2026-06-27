@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+keras
+streamlit
+matplotlib
+seaborn
+plotly
+opencv-python
+pillow
+joblib
+openpyxl
+kagglehub
+ucimlrepo

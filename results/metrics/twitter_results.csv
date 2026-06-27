@@ -1,0 +1,8 @@
+dataset,tipo_dado,modelo,arquitetura_ou_hiperparametros,accuracy,precision,recall,f1_score,tempo_treinamento,tempo_predicao
+Twitter US Airline Sentiment,textual,Random Forest config 1,"{'n_estimators': 100, 'max_depth': None}",0.7602459016393442,0.7524351007909696,0.7602459016393442,0.7371275963885527,1.489082000000053,0.029136999999536783
+Twitter US Airline Sentiment,textual,Random Forest config 2,"{'n_estimators': 200, 'max_depth': 10}",0.6396857923497268,0.6925588345466773,0.6396857923497268,0.5144747560228732,0.4396235999993223,0.04899769999974524
+Twitter US Airline Sentiment,textual,Random Forest config 3,"{'n_estimators': 300, 'max_depth': 20}",0.6721311475409836,0.7171099563682936,0.6721311475409836,0.5782987670965759,0.9004181000000244,0.07008459999997285
+Twitter US Airline Sentiment,textual,MLP scikit-learn 1,"{'hidden_layer_sizes': (64,), 'activation': 'relu', 'max_iter': 250}",0.8063524590163934,0.7992164946815747,0.8063524590163934,0.7983307909769929,9.145548599999529,0.0025593999998818617
+Twitter US Airline Sentiment,textual,MLP scikit-learn 2,"{'hidden_layer_sizes': (128, 64), 'activation': 'relu', 'max_iter': 250}",0.8015710382513661,0.7977447829720798,0.8015710382513661,0.7930351245494596,12.484966300000451,0.005858100001205457
+Twitter US Airline Sentiment,textual,MLP scikit-learn 3,"{'hidden_layer_sizes': (256, 128, 64), 'activation': 'relu', 'max_iter': 250}",0.805327868852459,0.7975121476624393,0.805327868852459,0.7973555385418565,31.14129739999953,0.008136300000842311
+Twitter US Airline Sentiment,textual,Keras densa,TF-IDF + Dense(128)+Dropout+Dense(64)+Softmax,0.7704918032786885,0.7766455599695506,0.7704918032786885,0.7724061664208979,19.264215900000636,0.27015659999960917

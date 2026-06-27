@@ -1,0 +1,4 @@
+dataset,tipo_dado,modelo,arquitetura_ou_hiperparametros,accuracy,precision,recall,f1_score,tempo_treinamento,tempo_predicao
+Fruits-360 Dataset,imagem,Random Forest config 1,"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0.1738150999999561,0.032277399999657
+Dry Bean Dataset,tabular,MLP scikit-learn 1,"{'hidden_layer_sizes': (64,), 'activation': 'relu', 'max_iter': 300}",0.9247153874403232,0.9247194267897422,0.9247153874403232,0.9246418634779489,1.4107488999998168,0.0014281999992817
+Twitter US Airline Sentiment,textual,MLP scikit-learn 1,"{'hidden_layer_sizes': (64,), 'activation': 'relu', 'max_iter': 250}",0.8063524590163934,0.7992164946815747,0.8063524590163934,0.7983307909769929,9.145548599999527,0.0025593999998818
